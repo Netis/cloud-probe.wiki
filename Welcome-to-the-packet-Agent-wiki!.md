@@ -17,6 +17,6 @@ Besides, 3 useful tools are also provided.
 **gredump** is used for capturing GRE packet with filter, and save them to pcap file.\
 **gredemo** is a demo app which is used to read packet from a pcap file and send them all to remote NIC. This can be only used when built from source code.
 
-# Documents and Tips\
+# Documents and Tips
 [How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)
 
