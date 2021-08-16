@@ -1,0 +1,17 @@
+[简体中文](https://github.com/Netis/packet-agent/wiki/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0Packet-Agent%E7%9A%84%E7%BB%B4%E5%9F%BA)
+
+***
+Netis Packet Agent is an open source project to deal with such situation: it captures packets on Machine A but has to use them on Machine B. This case is very common when you try to monitor network traffic in the LAN but the infrastructure is incapable, for example
+
+There is neither TAP nor SPAN device in a physical environment.
+The Virtual Switch Flow Table does not support SPAN function in a virtualization environment.
+Also, this project aims at developing a suite of low cost but high efficiency tools to survive the challenge above.
+
+pktminerg is the very first one, which makes you easily capture packets from an NIC interface, encapsulate them with GRE(other tunnel protocols are going to be supported later) and send them to a remote machine for monitoring and analysis.
+
+![](https://github.com/Netis/packet-agent/blob/master/img/pktminerg.png)
+
+Besides, 3 useful tools are also provided.
+pcapcompare is a utility for comparing 2 different pcap files.
+gredump is used for capturing GRE packet with filter, and save them to pcap file.
+gredemo is a demo app which is used to read packet from a pcap file and send them all to remote NIC. This can be only used when built from source code.
