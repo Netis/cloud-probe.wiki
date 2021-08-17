@@ -24,7 +24,20 @@ Besides, 3 useful tools are also provided.
 [Basic Usage](https://github.com/Netis/packet-agent/wiki/Basic-Usage)\
 [Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
+### New Features
 
+
+### Contributing
+Fork the project and send pull requests. We welcome pull requests from members of all open source community.
+
+### License
+Copyright (c) 2018 - 2020 Netis.<br/>
+The content of this repository bound by the following licenses:
+- The computer software is licensed under the [BSD-3-Clause](./LICENSE.md).
+
+### Contact info
+* You can E-mail to [developer@netis.com](mailto:developer@netis.com).
+* You can also report issues and suggestions via [GitHub issues](https://github.com/Netis/packet-agent/issues).
 
 
 
