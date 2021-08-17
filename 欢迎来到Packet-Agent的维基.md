@@ -18,3 +18,17 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 ### 文档
 [安装](https://github.com/Netis/packet-agent/wiki/%E5%AE%89%E8%A3%85)  
 [使用](https://github.com/Netis/packet-agent/wiki/%E4%BD%BF%E7%94%A8)
+
+###新的功能
+
+### 贡献
+您可以fork本项目并提交Pull Request。我们欢迎所有开源社区的同学提交自己的贡献。
+
+### 许可证
+Copyright (c) 2018 - 2020 Netis.<br/>
+本项目库遵循下列许可证：
+- [BSD-3-Clause](./LICENSE.md).
+
+### 联系方式
+* 您可以给我们发邮件到[developer@netis.com](mailto:developer@netis.com)。
+* 您也可以在[GitHub issues](https://github.com/Netis/packet-agent/issues)直接报告问题和建议。
