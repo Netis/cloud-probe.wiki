@@ -21,7 +21,10 @@ Besides, 3 useful tools are also provided.
 ### Documents and Tips
 [How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)\
 [Build requirement and steps](https://github.com/Netis/packet-agent/blob/master/BUILD.md)\
-https://github.com/Netis/packet-agent/wiki/Basic-Usage\
+[Basic Usage](https://github.com/Netis/packet-agent/wiki/Basic-Usage)\
+[Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
+
+
 
 
 
