@@ -18,6 +18,8 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 ### 文档
 [安装](https://github.com/Netis/packet-agent/wiki/%E5%AE%89%E8%A3%85)  
 [使用](https://github.com/Netis/packet-agent/wiki/%E4%BD%BF%E7%94%A8)
+[Packet-Agent 云平台性能评测](./docs/Packet-Agent性能评测.md)（仅中文版）。
+[Packet-Agent libpcap 缓存与最大支持流量评测](./docs/Packet-Agent-libpcap缓存与最大支持流量评测.md)（仅中文版）。
 
 ###新的功能
 
