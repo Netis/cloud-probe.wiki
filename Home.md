@@ -19,5 +19,8 @@ Besides, 3 useful tools are also provided.
 **gredemo** is a demo app which is used to read packet from a pcap file and send them all to remote NIC. This can be only used when built from source code.
 
 ### Documents and Tips
-[How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)
+[How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)\
+[Build requirement and steps](https://github.com/Netis/packet-agent/blob/master/BUILD.md)\
+
+
 
