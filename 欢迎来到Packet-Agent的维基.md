@@ -22,6 +22,8 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 [Packet-Agent libpcap 缓存与最大支持流量评测](./docs/Packet-Agent-libpcap缓存与最大支持流量评测.md)（仅中文版）  
 
 ### 新的功能
+* [Vxlan隧道流量转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7#vxlan%E9%9A%A7%E9%81%93%E8%BD%AC%E5%8F%91-v051%E8%B5%B7)
+* [GRE隧道流量转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7#gre%E9%9A%A7%E9%81%93%E8%BD%AC%E5%8F%91-v050%E8%B5%B7)
 
 ### 贡献
 您可以fork本项目并提交Pull Request。我们欢迎所有开源社区的同学提交自己的贡献。
