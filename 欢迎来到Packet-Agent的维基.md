@@ -8,7 +8,7 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 因此，该项目提供一套低开销但是高性能的抓包工具，用于应对上述困难。
 - **pktminerg**是第一个发布的工具。该工具可以轻松地在网卡上抓数据包，用GRE头进行封装并发送到远端的设备，来进行数据包监控和分析。
 
-![packet agent's pktminerg capture traffic flow via GRE/Cloud](./img/pktminerg.png)
+![packet agent's pktminerg capture traffic flow via GRE/Cloud](https://github.com/Netis/packet-agent/blob/master/img/pktminerg.png)
 
 此外，还有另外3个工具：
 - **pcapcompare**用于比较两个pcap文件
@@ -18,8 +18,8 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 ### 文档
 [安装](https://github.com/Netis/packet-agent/wiki/%E5%AE%89%E8%A3%85)  
 [使用](https://github.com/Netis/packet-agent/wiki/%E4%BD%BF%E7%94%A8)  
-[Packet-Agent 云平台性能评测](./docs/Packet-Agent性能评测.md)（仅中文版）  
-[Packet-Agent libpcap 缓存与最大支持流量评测](./docs/Packet-Agent-libpcap缓存与最大支持流量评测.md)（仅中文版）  
+[Packet-Agent 云平台性能评测](https://github.com/Netis/packet-agent/blob/master/docs/Packet-Agent%E6%80%A7%E8%83%BD%E8%AF%84%E6%B5%8B.md)（仅中文版）  
+[Packet-Agent libpcap 缓存与最大支持流量评测](https://github.com/Netis/packet-agent/blob/master/docs/%E4%BA%91%E7%8E%AF%E5%A2%83%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE%E9%95%9C%E5%83%8F%E9%87%87%E9%9B%86%E6%96%B9%E6%A1%88%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%AF%B9%E6%AF%94.md)（仅中文版）  
 
 ### 新的功能
 * [Vxlan隧道流量转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7#vxlan%E9%9A%A7%E9%81%93%E8%BD%AC%E5%8F%91-v051%E8%B5%B7)
