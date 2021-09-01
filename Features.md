@@ -1,4 +1,7 @@
 # Features
+### Packet with VLAN (From Packet Agent v0.5.2)
+#### Introduction
+VLAN is a set of equipment and users on logic. They are not affected by their locations. Based on function, department and other factors, they are associated and communicated as if they are in the same network. In packtes, VLAN header is out of the IP header. From the version, Packet-Agent can decode VLAN header and transfer the packets with VLAN header.
 
 ### Vxlan Tunnel Forwarding (From Packet Agent v0.5.1)
 #### Introduction
