@@ -25,6 +25,7 @@ Besides, 3 useful tools are also provided.
 [Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
 ### New Features
+* [Packets with VLAN header](https://github.com/Netis/packet-agent/wiki/Features)
 * [Vxlan Tunnel Forwarding](https://github.com/Netis/packet-agent/wiki/Features#vxlan-tunnel-forwarding-from-packet-agent-v051)
 * [GRE Tunnel Forwarding](https://github.com/Netis/packet-agent/wiki/Features#gre-tunnel-forwarding-from-packet-agent-v050)
 
