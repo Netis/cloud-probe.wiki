@@ -11,6 +11,7 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 ![packet agent's pktminerg capture traffic flow via GRE/Cloud](https://github.com/Netis/packet-agent/blob/master/img/pktminerg.png)
 
 此外，还有另外3个工具：
+- [存储数据包](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 - **pcapcompare**用于比较两个pcap文件
 - **gredump**根据特定的过滤规则抓取GRE数据包，并存储为pcap文件。
 - **gredemo**是一个demo应用程序，可以从pcap文件读取数据包，然后把它们发送到远端网卡。这个程序只能通过源代码编译生成。
