@@ -11,7 +11,6 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 ![packet agent's pktminerg capture traffic flow via GRE/Cloud](https://github.com/Netis/packet-agent/blob/master/img/pktminerg.png)
 
 此外，还有另外3个工具：
-- [存储数据包](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 - **pcapcompare**用于比较两个pcap文件
 - **gredump**根据特定的过滤规则抓取GRE数据包，并存储为pcap文件。
 - **gredemo**是一个demo应用程序，可以从pcap文件读取数据包，然后把它们发送到远端网卡。这个程序只能通过源代码编译生成。
@@ -23,6 +22,7 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 [Packet-Agent libpcap 缓存与最大支持流量评测](https://github.com/Netis/packet-agent/blob/master/docs/%E4%BA%91%E7%8E%AF%E5%A2%83%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE%E9%95%9C%E5%83%8F%E9%87%87%E9%9B%86%E6%96%B9%E6%A1%88%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%AF%B9%E6%AF%94.md)（仅中文版）  
 
 ### 新的功能
+*  [存储数据包](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 * [带VLAN头数据包转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 * [Vxlan隧道流量转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7#vxlan%E9%9A%A7%E9%81%93%E8%BD%AC%E5%8F%91-v051%E8%B5%B7)
 * [GRE隧道流量转发](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7#gre%E9%9A%A7%E9%81%93%E8%BD%AC%E5%8F%91-v050%E8%B5%B7)
