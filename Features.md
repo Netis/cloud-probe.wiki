@@ -1,4 +1,8 @@
 # Features
+### support transferring packets with Zeromq  (From Packet Agent v0.5.3)
+#### Introduction
+ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking library but acts like a concurrency framework and it ensure the reliable transferring. Packet-Agent can encapsulate the packets with GRE and transfer them to their destinations. By using "--zmq_port", we can specify the dest port. By the way, we can set multiple destinations followed by "-r". 
+
 ### Dump packet on local server (From Packet Agent v0.5.3)
 #### Introduction
 Sometimes we need to dump the captured packets on the local server instead of transferring them. And in this version, the feature is added. By using Parameter "--dump" and "interval", we can specify the directory and interval for packets saving. For example: "pktminerg -i ens33 --dump /root/tmp/ --interval 15". then, the packets will be saved as .pcap file in /root/tmp/ and there will be a new pcap file every 15 sec.
