@@ -1,4 +1,8 @@
 # Features
+### support the limit of transferring packets(From Packet Agent v0.5.4)
+#### Introduction
+In most cases, limiting the speed of transferring packets would be a very useful feature. By using the parameter "--mbps", we can use this function. By the way, the type of the number followed by the parameter is the type of "double".
+
 ### support transferring packets with Zeromq  (From Packet Agent v0.5.3)
 #### Introduction
 ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking library but acts like a concurrency framework and it ensure the reliable transferring. Packet-Agent can encapsulate the packets with GRE and transfer them to their destinations. By using "--zmq_port", we can specify the dest port. By the way, we can set multiple destinations followed by "-r". 
