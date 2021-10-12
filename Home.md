@@ -25,6 +25,7 @@ Besides, 3 useful tools are also provided.
 [Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
 ### New Features
+* [support the limit of transferring packets](https://github.com/Netis/packet-agent/wiki/Features)
 * [ZeroMQ support](https://github.com/Netis/packet-agent/wiki/Features)
 * [File mode](https://github.com/Netis/packet-agent/wiki/Features)
 * [Packets with VLAN header](https://github.com/Netis/packet-agent/wiki/Features)
