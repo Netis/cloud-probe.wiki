@@ -1,5 +1,5 @@
 # Features
-### support the limit of transferring packets(From Packet Agent v0.5.6)
+### support the wildcard character int the parameter "--expression" (From Packet Agent v0.5.6)
 #### Introduction
 From this release, we can set the name of the network interface in the parameter "--expression", such as "--expression host nic.eth0". By doing that, the name of the interface will be translated to its ip as a filter.
 # Features
