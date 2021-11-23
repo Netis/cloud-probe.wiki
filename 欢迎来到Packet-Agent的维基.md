@@ -22,6 +22,7 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 [Packet-Agent libpcap 缓存与最大支持流量评测](https://github.com/Netis/packet-agent/blob/master/docs/%E4%BA%91%E7%8E%AF%E5%A2%83%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE%E9%95%9C%E5%83%8F%E9%87%87%E9%9B%86%E6%96%B9%E6%A1%88%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%AF%B9%E6%AF%94.md)（仅中文版）  
 
 ### 新的功能
+*  [参数“--dir”支持方向判定](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 *  [参数“--expression”设置网卡名称](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 *  [限制转发速率](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
 *  [存储数据包](https://github.com/Netis/packet-agent/wiki/%E6%96%B0%E7%89%B9%E6%80%A7)
