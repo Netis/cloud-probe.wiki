@@ -1,4 +1,9 @@
 # Features
+### support the new parameter "--expression" (From Packet Agent v0.5.7)
+#### Introduction
+When we use tcpreplay to play the pcap file and want PA to transfer the packet, we usually want to add a bit in the GRE/VXLan to indicate the direction of the packet (incoming or outgoing). By using the parameter "--dir", we can realize that feature. For example, when we use "--dir host_10.1.1.1", if the dst ip of the packet is "10.1.1.1", it will be marked as "incoming" and in the same way, when if the src ip is 10.1.1.1, it will be marked as "outgoing". By the way, the name of interface name can be used also, as that used in the parameter of "--expression".
+   
+# Features
 ### support the wildcard character int the parameter "--expression" (From Packet Agent v0.5.6)
 #### Introduction
 From this release, we can set the name of the network interface in the parameter "--expression", such as "--expression host nic.eth0". By doing that, the name of the interface will be translated to its ip as a filter.
