@@ -1,4 +1,8 @@
 # Features
+### support capturing packets from multiple network interfaces (From Packet Agent v0.5.8)
+#### Introduction
+capturing packets from multiple network interfaces is a general requirement in many cases and this feature is supported from v0.5.8. To do that, we can input the commond: pktminerg "-i eth0 -k 1 -r X.X.X.X" "-i eth1 -n 2 -r X.x.x.x" ....
+
 ### support the new parameter "--expression" (From Packet Agent v0.5.7)
 #### Introduction
 When we use tcpreplay to play the pcap file and want PA to transfer the packet, we usually want to add a bit in the GRE/VXLan to indicate the direction of the packet (incoming or outgoing). By using the parameter "--dir", we can realize that feature. For example, when we use "--dir host_10.1.1.1", if the dst ip of the packet is "10.1.1.1", it will be marked as "incoming" and in the same way, when if the src ip is 10.1.1.1, it will be marked as "outgoing". By the way, the name of interface name can be used also, as that used in the parameter of "--expression".
