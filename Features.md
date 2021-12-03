@@ -1,4 +1,8 @@
 # Features
+### support the paraemter of "--slice" (From Packet Agent v0.5.9)
+#### Introduction
+Sometimes, only the headers of the packets are significant to users. In such a case, we can use that parameter to slice the packets. For example, "--slice 200", only the first 200 bytes will be transferred.
+
 ### support capturing packets from multiple network interfaces (From Packet Agent v0.5.8)
 #### Introduction
 capturing packets from multiple network interfaces is a general requirement in many cases and this feature is supported from v0.5.8. To do that, we can input the commond: pktminerg "-i eth0 -k 1 -r X.X.X.X" "-i eth1 -n 2 -r X.x.x.x" ....
