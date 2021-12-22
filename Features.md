@@ -1,4 +1,8 @@
 # Features
+### support the paraemter of "--slice" (From Packet Agent v0.5.10)
+#### Introduction
+support compiling and execute on the platform of Windows. Besides, the name of network interface in Chinese can also be supported.
+  
 ### support the paraemter of "--slice" (From Packet Agent v0.5.9)
 #### Introduction
 Sometimes, only the headers of the packets are significant to users. In such a case, we can use that parameter to slice the packets. For example, "--slice 200", only the first 200 bytes will be transferred.
