@@ -25,6 +25,7 @@ Besides, 3 useful tools are also provided.
 [Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
 ### New Features
+* [support Windows ](https://github.com/Netis/packet-agent/wiki/Features)
 * [support parameter ”--slice“ ](https://github.com/Netis/packet-agent/wiki/Features)
 * [support capturing packets from multiple ](https://github.com/Netis/packet-agent/wiki/Features)
 * [support the parameter "--dir"](https://github.com/Netis/packet-agent/wiki/Features)
