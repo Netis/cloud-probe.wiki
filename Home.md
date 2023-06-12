@@ -25,6 +25,14 @@ Besides, 3 useful tools are also provided.
 [Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
 ### New Features
+* [remove libpcap lib dependency](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support Daemonset capturing in k8s and KVM](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support auto-dection of network interface](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support multi-interface capturing](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support auto-detction of the direction with mac](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support MPLS encapsulate for ZMQ ](https://github.com/Netis/packet-agent/wiki/Features)
+* [ Support log module](https://github.com/Netis/packet-agent/wiki/Features)
+* [Support VXLAN port configurable](https://github.com/Netis/packet-agent/wiki/Features)
 * [support Windows ](https://github.com/Netis/packet-agent/wiki/Features)
 * [support parameter ”--slice“ ](https://github.com/Netis/packet-agent/wiki/Features)
 * [support capturing packets from multiple ](https://github.com/Netis/packet-agent/wiki/Features)
