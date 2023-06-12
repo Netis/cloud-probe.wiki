@@ -1,4 +1,37 @@
 # Features
+### remove libpcap lib dependency (From Packet Agent v0.6.0)
+#### Introduction
+Link libpcap library statically, and Users need not to install it.
+
+### Support Daemonset capturing in k8s and KVM (From Packet Agent v0.6.0)
+#### Introduction
+In K8S, Packet-Agent can be installed in a pod and then, it can capture the traffic in other pods of the same node (with -c parameter, by which containerId followed). 
+Note: the pod of Packet-Agent should be configured to monitor all the process on the node.
+In KVM, Packet-Agent can be installed on the host, it can capture the traffic in its virtual machines(with -k parameter, by which the name of the virtual machine followed). 
+
+### Support auto-dection of network interface (From Packet Agent v0.6.0)
+#### Introduction
+When the network interface is down, Packet-Agent can check its status periodically, and will capture its traffic once it goes to work.
+
+### Support multi-interface capturing (From Packet Agent v0.6.0)
+#### Introduction
+Packet-Agent can capture the traffic on multiple network-interface(pods or virtual machines) at the same time.
+
+### Support auto-detction of the direction with mac (From Packet Agent v0.6.0)
+#### Introduction
+Packet-Agent can detect the direction of the message(request or response) with mac when "auto" is followed after "--dir"
+
+### Support MPLS encapsulate for ZMQ (From Packet Agent v0.6.0)
+#### Introduction
+When forwarding with ZMQ, Packet-Agent will encapsulate the message with MPLS.
+
+### Support log module (From Packet Agent v0.6.0)
+#### Introduction
+Log module is added and could be configured with the configuration file.
+
+### Support VXLAN port configurable (From Packet Agent v0.6.0)
+#### Introduction
+When encapsulate with VXLAN, we could set the vxlan port (the parameter "-x") and default is 4789
 
 ### support the paraemter of "--slice" (From Packet Agent v0.5.10)
 #### Introduction
