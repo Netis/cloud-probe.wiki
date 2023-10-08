@@ -17,6 +17,7 @@ Besides, 3 useful tools are also provided.
 **pcapcompare** is a utility for comparing 2 different pcap files.\
 **gredump** is used for capturing GRE packet with filter, and save them to pcap file.\
 **gredemo** is a demo app which is used to read packet from a pcap file and send them all to remote NIC. This can be only used when built from source code.
+**ProbeDaemon** is a new added module from v0.7.0, which is responsible for the management of the pktminerg process. It can pull and kill pktminerg process and set the parameters of pktminerg in the command line. This module should work with CPM (Cloud Probe Manager)，which provides a user interface to set the strategies of pktminerg and can also display the statistis reported from pktminerg in graphs. You can contact Netis for the further support of CPM, or you can also develop your CPM.
 
 ### Documents and Tips
 [How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)\
