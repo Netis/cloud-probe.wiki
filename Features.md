@@ -1,4 +1,8 @@
 # Features
+### add probeDaemon (From Packet Agent v0.7.0)
+#### Introduction
+This new added module is responsible the management of pktminerg. It should work with CPM.
+
 ### remove libpcap lib dependency (From Packet Agent v0.6.0)
 #### Introduction
 Link libpcap library statically, and Users need not to install it.
