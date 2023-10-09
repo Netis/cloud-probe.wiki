@@ -20,12 +20,11 @@ Besides, 3 useful tools are also provided.
 **ProbeDaemon** is a new added module from v0.7.0, which is responsible for the management of the pktminerg process. It can pull and kill pktminerg process and set the parameters of pktminerg in the command line. This module should work with CPM (Cloud Probe Manager)，which provides a user interface to set the strategies of pktminerg and can also display the statistis reported from pktminerg in graphs. You can contact Netis for the further support of CPM, or you can also develop your CPM.
 
 ### Documents and Tips
-[How to get started?](https://github.com/Netis/packet-agent/wiki/How-to-get-started%3F)\
 [Build requirement and steps](https://github.com/Netis/packet-agent/blob/master/BUILD.md)\
 [Basic Usage](https://github.com/Netis/packet-agent/wiki/Basic-Usage)\
-[Release information roadmap](https://github.com/Netis/packet-agent/blob/master/CHANGES.md)
 
 ### New Features
+* [Module ProbeDaemon added](https://github.com/Netis/packet-agent/wiki/Features)
 * [remove libpcap lib dependency](https://github.com/Netis/packet-agent/wiki/Features)
 * [Support Daemonset capturing in k8s and KVM](https://github.com/Netis/packet-agent/wiki/Features)
 * [Support auto-dection of network interface](https://github.com/Netis/packet-agent/wiki/Features)
