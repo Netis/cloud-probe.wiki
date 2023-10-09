@@ -16,9 +16,7 @@ Netis Packet Agent是一个用于解决如下问题的开源项目：设备A上�
 - **gredemo**是一个demo应用程序，可以从pcap文件读取数据包，然后把它们发送到远端网卡。这个程序只能通过源代码编译生成。
 - **probeDaemon**是pktminerg的管理程序（从v0.7.0）.它可以拉起和停止pktminerg,并且设定命令行的参数。该模块需要和CPM（Cloud Probe Mananger）.CPM提供了用户界面，可以对pktminerg的策略进行配置，同时还可以图形化显示pktminerg上报的统计数据。您可以联系Netis获取关于CPM的进一步支持，或者可以开发自己的CPM。
 
-### 文档
-[安装](https://github.com/Netis/packet-agent/wiki/%E5%AE%89%E8%A3%85)  
-[使用](https://github.com/Netis/packet-agent/wiki/%E4%BD%BF%E7%94%A8)  
+### 文档 
 [Packet-Agent 云平台性能评测](https://github.com/Netis/packet-agent/blob/master/docs/Packet-Agent%E6%80%A7%E8%83%BD%E8%AF%84%E6%B5%8B.md)（仅中文版）  
 [Packet-Agent libpcap 缓存与最大支持流量评测](https://github.com/Netis/packet-agent/blob/master/docs/%E4%BA%91%E7%8E%AF%E5%A2%83%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE%E9%95%9C%E5%83%8F%E9%87%87%E9%9B%86%E6%96%B9%E6%A1%88%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%AF%B9%E6%AF%94.md)（仅中文版）  
 
