@@ -1,5 +1,5 @@
 # Welcome to Netis Cloud Probe wiki!
-[简体中文](https://github.com/Netis/packet-agent/wiki/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0Packet-Agent%E7%9A%84%E7%BB%B4%E5%9F%BA)
+[简体中文](https://github.com/Netis/cloud-probe/wiki/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0Cloud-Probe%E7%9A%84%E7%BB%B4%E5%9F%BA)
 
 ***
 Netis Cloud probe(Packet Agent, name used before) is an open source project to deal with such situation: it captures packets on Machine A but has to use them on Machine B. This case is very common when you try to monitor network traffic in the LAN but the infrastructure is incapable, for example
