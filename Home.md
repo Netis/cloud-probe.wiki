@@ -21,7 +21,6 @@ Besides, 3 useful tools are also provided.
 
 ### Documents and Tips
 [Build requirement and steps](https://github.com/Netis/packet-agent/blob/master/BUILD.md)\
-[Basic Usage](https://github.com/Netis/packet-agent/wiki/Basic-Usage)\
 
 ### New Features
 * [Module ProbeDaemon added](https://github.com/Netis/packet-agent/wiki/Features)
